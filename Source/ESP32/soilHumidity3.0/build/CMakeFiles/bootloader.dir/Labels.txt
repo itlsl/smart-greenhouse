@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/alientek/esp32/my_project/soilHumidity3.0/build/CMakeFiles/bootloader
+/home/alientek/esp32/my_project/soilHumidity3.0/build/CMakeFiles/bootloader.rule
+/home/alientek/esp32/my_project/soilHumidity3.0/build/CMakeFiles/bootloader-complete.rule
+/home/alientek/esp32/my_project/soilHumidity3.0/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/alientek/esp32/my_project/soilHumidity3.0/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/alientek/esp32/my_project/soilHumidity3.0/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/alientek/esp32/my_project/soilHumidity3.0/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
+/home/alientek/esp32/my_project/soilHumidity3.0/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/alientek/esp32/my_project/soilHumidity3.0/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/alientek/esp32/my_project/soilHumidity3.0/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
